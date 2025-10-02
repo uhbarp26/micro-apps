@@ -1,0 +1,351 @@
+/**
+ * Design System - Form Component Styles
+ * 
+ * This file contains all form-related component styles using design system tokens.
+ */
+
+@layer components {
+  /* Form Group */
+  .ds-form-group {
+    margin-bottom: var(--ds-space-form-group);
+  }
+
+  .ds-form-section {
+    margin-bottom: var(--ds-space-form-section);
+  }
+
+  /* Form Label */
+  .ds-form-label {
+    display: block;
+    font-size: var(--ds-text-sm);
+    font-weight: var(--ds-font-medium);
+    color: var(--ds-color-text-primary);
+    margin-bottom: var(--ds-space-1-5);
+    line-height: var(--ds-leading-normal);
+  }
+
+  .ds-form-label-required::after {
+    content: '*';
+    color: var(--ds-color-error-500);
+    margin-left: var(--ds-space-1);
+  }
+
+  /* Form Input */
+  .ds-form-input {
+    width: 100%;
+    padding: var(--ds-space-2-5) var(--ds-space-3);
+    font-size: var(--ds-text-base);
+    line-height: var(--ds-leading-normal);
+    color: var(--ds-color-text-primary);
+    background-color: var(--ds-color-surface-elevated);
+    border: var(--ds-border-input);
+    border-radius: var(--ds-radius-input);
+    box-shadow: var(--ds-shadow-input);
+    transition: all 150ms ease-in-out;
+    appearance: none;
+  }
+
+  .ds-form-input::placeholder {
+    color: var(--ds-color-text-tertiary);
+  }
+
+  .ds-form-input:focus {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    border: var(--ds-border-input-focus);
+    box-shadow: var(--ds-shadow-input-focus);
+  }
+
+  .ds-form-input:disabled {
+    background-color: var(--ds-color-surface);
+    color: var(--ds-color-text-disabled);
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+
+  /* Input Sizes */
+  .ds-form-input-sm {
+    padding: var(--ds-space-2) var(--ds-space-2-5);
+    font-size: var(--ds-text-sm);
+  }
+
+  .ds-form-input-lg {
+    padding: var(--ds-space-3) var(--ds-space-4);
+    font-size: var(--ds-text-lg);
+  }
+
+  /* Input States */
+  .ds-form-input-error {
+    border: var(--ds-border-input-error);
+    box-shadow: var(--ds-shadow-focus-error);
+  }
+
+  .ds-form-input-success {
+    border: var(--ds-border-input-success);
+    box-shadow: var(--ds-shadow-focus-success);
+  }
+
+  /* Textarea */
+  .ds-form-textarea {
+    resize: vertical;
+    min-height: 4rem;
+  }
+
+  /* Select */
+  .ds-form-select {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+    background-position: right var(--ds-space-2-5) center;
+    background-repeat: no-repeat;
+    background-size: 1.5em 1.5em;
+    padding-right: var(--ds-space-10);
+  }
+
+  /* Checkbox */
+  .ds-form-checkbox {
+    width: 1rem;
+    height: 1rem;
+    color: var(--ds-color-primary-600);
+    background-color: var(--ds-color-surface-elevated);
+    border: var(--ds-border-input);
+    border-radius: var(--ds-radius-sm);
+    cursor: pointer;
+    transition: all 150ms ease-in-out;
+  }
+
+  .ds-form-checkbox:checked {
+    background-color: var(--ds-color-primary-600);
+    border-color: var(--ds-color-primary-600);
+  }
+
+  .ds-form-checkbox:focus {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    box-shadow: var(--ds-shadow-focus-primary);
+  }
+
+  /* Radio */
+  .ds-form-radio {
+    width: 1rem;
+    height: 1rem;
+    color: var(--ds-color-primary-600);
+    background-color: var(--ds-color-surface-elevated);
+    border: var(--ds-border-input);
+    border-radius: var(--ds-radius-full);
+    cursor: pointer;
+    transition: all 150ms ease-in-out;
+  }
+
+  .ds-form-radio:checked {
+    background-color: var(--ds-color-primary-600);
+    border-color: var(--ds-color-primary-600);
+  }
+
+  .ds-form-radio:focus {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    box-shadow: var(--ds-shadow-focus-primary);
+  }
+
+  /* Form Help Text */
+  .ds-form-help {
+    font-size: var(--ds-text-sm);
+    color: var(--ds-color-text-tertiary);
+    margin-top: var(--ds-space-1-5);
+    line-height: var(--ds-leading-normal);
+  }
+
+  /* Form Error Text */
+  .ds-form-error {
+    font-size: var(--ds-text-sm);
+    color: var(--ds-color-error-600);
+    margin-top: var(--ds-space-1-5);
+    line-height: var(--ds-leading-normal);
+    display: flex;
+    align-items: center;
+    gap: var(--ds-space-1);
+  }
+
+  /* Form Success Text */
+  .ds-form-success {
+    font-size: var(--ds-text-sm);
+    color: var(--ds-color-success-600);
+    margin-top: var(--ds-space-1-5);
+    line-height: var(--ds-leading-normal);
+    display: flex;
+    align-items: center;
+    gap: var(--ds-space-1);
+  }
+
+  /* Input Group */
+  .ds-input-group {
+    display: flex;
+    align-items: stretch;
+  }
+
+  .ds-input-group .ds-form-input {
+    border-radius: 0;
+    border-right-width: 0;
+  }
+
+  .ds-input-group .ds-form-input:first-child {
+    border-top-left-radius: var(--ds-radius-input);
+    border-bottom-left-radius: var(--ds-radius-input);
+  }
+
+  .ds-input-group .ds-form-input:last-child {
+    border-top-right-radius: var(--ds-radius-input);
+    border-bottom-right-radius: var(--ds-radius-input);
+    border-right-width: var(--ds-border-default);
+  }
+
+  .ds-input-group .ds-form-input:only-child {
+    border-radius: var(--ds-radius-input);
+    border-right-width: var(--ds-border-default);
+  }
+
+  /* Input Group Addon */
+  .ds-input-addon {
+    display: flex;
+    align-items: center;
+    padding: var(--ds-space-2-5) var(--ds-space-3);
+    font-size: var(--ds-text-base);
+    color: var(--ds-color-text-secondary);
+    background-color: var(--ds-color-surface);
+    border: var(--ds-border-input);
+    white-space: nowrap;
+  }
+
+  .ds-input-addon:first-child {
+    border-top-left-radius: var(--ds-radius-input);
+    border-bottom-left-radius: var(--ds-radius-input);
+    border-right-width: 0;
+  }
+
+  .ds-input-addon:last-child {
+    border-top-right-radius: var(--ds-radius-input);
+    border-bottom-right-radius: var(--ds-radius-input);
+    border-left-width: 0;
+  }
+
+  /* Search Input */
+  .ds-form-search {
+    padding-left: var(--ds-space-10);
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z'/%3e%3c/svg%3e");
+    background-position: left var(--ds-space-3) center;
+    background-repeat: no-repeat;
+    background-size: 1rem 1rem;
+  }
+
+  /* File Input */
+  .ds-form-file {
+    cursor: pointer;
+  }
+
+  .ds-form-file::-webkit-file-upload-button {
+    margin-right: var(--ds-space-3);
+    padding: var(--ds-space-1-5) var(--ds-space-3);
+    color: var(--ds-color-text-secondary);
+    background-color: var(--ds-color-surface);
+    border: var(--ds-border-input);
+    border-radius: var(--ds-radius-sm);
+    font-size: var(--ds-text-sm);
+    cursor: pointer;
+  }
+
+  /* Switch */
+  .ds-form-switch {
+    position: relative;
+    display: inline-flex;
+    width: 2.75rem;
+    height: 1.5rem;
+    background-color: var(--ds-color-secondary-300);
+    border: 2px solid transparent;
+    border-radius: var(--ds-radius-full);
+    cursor: pointer;
+    transition: all 150ms ease-in-out;
+  }
+
+  .ds-form-switch:checked {
+    background-color: var(--ds-color-primary-600);
+  }
+
+  .ds-form-switch::before {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 1rem;
+    height: 1rem;
+    background-color: white;
+    border-radius: var(--ds-radius-full);
+    transition: all 150ms ease-in-out;
+    box-shadow: var(--ds-shadow-sm);
+  }
+
+  .ds-form-switch:checked::before {
+    transform: translateX(1.25rem);
+  }
+
+  .ds-form-switch:focus {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    box-shadow: var(--ds-shadow-focus-primary);
+  }
+
+  /* Range */
+  .ds-form-range {
+    width: 100%;
+    height: 0.5rem;
+    background-color: var(--ds-color-secondary-200);
+    border-radius: var(--ds-radius-full);
+    appearance: none;
+    cursor: pointer;
+  }
+
+  .ds-form-range::-webkit-slider-thumb {
+    width: 1.25rem;
+    height: 1.25rem;
+    background-color: var(--ds-color-primary-600);
+    border-radius: var(--ds-radius-full);
+    border: 2px solid white;
+    box-shadow: var(--ds-shadow-sm);
+    cursor: pointer;
+    appearance: none;
+  }
+
+  .ds-form-range::-moz-range-thumb {
+    width: 1.25rem;
+    height: 1.25rem;
+    background-color: var(--ds-color-primary-600);
+    border-radius: var(--ds-radius-full);
+    border: 2px solid white;
+    box-shadow: var(--ds-shadow-sm);
+    cursor: pointer;
+  }
+
+  /* Form Grid */
+  .ds-form-grid {
+    display: grid;
+    gap: var(--ds-space-form-element);
+  }
+
+  .ds-form-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ds-form-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .ds-form-grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  @media (max-width: 768px) {
+    .ds-form-grid-2,
+    .ds-form-grid-3,
+    .ds-form-grid-4 {
+      grid-template-columns: 1fr;
+    }
+  }
+}

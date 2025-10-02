@@ -1,0 +1,131 @@
+/**
+ * Design System - Typography Tokens
+ * 
+ * This file contains all typography-related design tokens including
+ * font families, sizes, weights, line heights, and letter spacing.
+ */
+
+@layer base {
+  :root {
+    /* Font Families */
+    --ds-font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --ds-font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+    --ds-font-mono: ui-monospace, SFMono-Regular, "SF Mono", Consolas, "Liberation Mono", Menlo, monospace;
+
+    /* Font Sizes */
+    --ds-text-xs: 0.75rem;      /* 12px */
+    --ds-text-sm: 0.875rem;     /* 14px */
+    --ds-text-base: 1rem;       /* 16px */
+    --ds-text-lg: 1.125rem;     /* 18px */
+    --ds-text-xl: 1.25rem;      /* 20px */
+    --ds-text-2xl: 1.5rem;      /* 24px */
+    --ds-text-3xl: 1.875rem;    /* 30px */
+    --ds-text-4xl: 2.25rem;     /* 36px */
+    --ds-text-5xl: 3rem;        /* 48px */
+    --ds-text-6xl: 3.75rem;     /* 60px */
+    --ds-text-7xl: 4.5rem;      /* 72px */
+    --ds-text-8xl: 6rem;        /* 96px */
+    --ds-text-9xl: 8rem;        /* 128px */
+
+    /* Font Weights */
+    --ds-font-thin: 100;
+    --ds-font-extralight: 200;
+    --ds-font-light: 300;
+    --ds-font-normal: 400;
+    --ds-font-medium: 500;
+    --ds-font-semibold: 600;
+    --ds-font-bold: 700;
+    --ds-font-extrabold: 800;
+    --ds-font-black: 900;
+
+    /* Line Heights */
+    --ds-leading-none: 1;
+    --ds-leading-tight: 1.25;
+    --ds-leading-snug: 1.375;
+    --ds-leading-normal: 1.5;
+    --ds-leading-relaxed: 1.625;
+    --ds-leading-loose: 2;
+
+    /* Letter Spacing */
+    --ds-tracking-tighter: -0.05em;
+    --ds-tracking-tight: -0.025em;
+    --ds-tracking-normal: 0em;
+    --ds-tracking-wide: 0.025em;
+    --ds-tracking-wider: 0.05em;
+    --ds-tracking-widest: 0.1em;
+
+    /* Typography Scale Presets */
+    --ds-heading-1-size: var(--ds-text-4xl);
+    --ds-heading-1-weight: var(--ds-font-bold);
+    --ds-heading-1-leading: var(--ds-leading-tight);
+    --ds-heading-1-tracking: var(--ds-tracking-tight);
+
+    --ds-heading-2-size: var(--ds-text-3xl);
+    --ds-heading-2-weight: var(--ds-font-semibold);
+    --ds-heading-2-leading: var(--ds-leading-tight);
+    --ds-heading-2-tracking: var(--ds-tracking-tight);
+
+    --ds-heading-3-size: var(--ds-text-2xl);
+    --ds-heading-3-weight: var(--ds-font-semibold);
+    --ds-heading-3-leading: var(--ds-leading-snug);
+    --ds-heading-3-tracking: var(--ds-tracking-normal);
+
+    --ds-heading-4-size: var(--ds-text-xl);
+    --ds-heading-4-weight: var(--ds-font-medium);
+    --ds-heading-4-leading: var(--ds-leading-snug);
+    --ds-heading-4-tracking: var(--ds-tracking-normal);
+
+    --ds-heading-5-size: var(--ds-text-lg);
+    --ds-heading-5-weight: var(--ds-font-medium);
+    --ds-heading-5-leading: var(--ds-leading-normal);
+    --ds-heading-5-tracking: var(--ds-tracking-normal);
+
+    --ds-heading-6-size: var(--ds-text-base);
+    --ds-heading-6-weight: var(--ds-font-medium);
+    --ds-heading-6-leading: var(--ds-leading-normal);
+    --ds-heading-6-tracking: var(--ds-tracking-normal);
+
+    --ds-body-large-size: var(--ds-text-lg);
+    --ds-body-large-weight: var(--ds-font-normal);
+    --ds-body-large-leading: var(--ds-leading-relaxed);
+    --ds-body-large-tracking: var(--ds-tracking-normal);
+
+    --ds-body-size: var(--ds-text-base);
+    --ds-body-weight: var(--ds-font-normal);
+    --ds-body-leading: var(--ds-leading-normal);
+    --ds-body-tracking: var(--ds-tracking-normal);
+
+    --ds-body-small-size: var(--ds-text-sm);
+    --ds-body-small-weight: var(--ds-font-normal);
+    --ds-body-small-leading: var(--ds-leading-normal);
+    --ds-body-small-tracking: var(--ds-tracking-normal);
+
+    --ds-caption-size: var(--ds-text-xs);
+    --ds-caption-weight: var(--ds-font-normal);
+    --ds-caption-leading: var(--ds-leading-normal);
+    --ds-caption-tracking: var(--ds-tracking-wide);
+
+    --ds-overline-size: var(--ds-text-xs);
+    --ds-overline-weight: var(--ds-font-semibold);
+    --ds-overline-leading: var(--ds-leading-normal);
+    --ds-overline-tracking: var(--ds-tracking-widest);
+  }
+
+  @media (min-width: 768px) {
+    :root {
+      /* Responsive Typography - Tablet */
+      --ds-heading-1-size: var(--ds-text-5xl);
+      --ds-heading-2-size: var(--ds-text-4xl);
+      --ds-heading-3-size: var(--ds-text-3xl);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    :root {
+      /* Responsive Typography - Desktop */
+      --ds-heading-1-size: var(--ds-text-6xl);
+      --ds-heading-2-size: var(--ds-text-5xl);
+      --ds-heading-3-size: var(--ds-text-4xl);
+    }
+  }
+}

@@ -1,0 +1,132 @@
+/**
+ * Design System - Spacing Tokens
+ * 
+ * This file contains all spacing-related design tokens including
+ * padding, margin, gaps, and layout spacing values.
+ */
+
+@layer base {
+  :root {
+    /* Base Spacing Scale */
+    --ds-space-0: 0;
+    --ds-space-px: 1px;
+    --ds-space-0-5: 0.125rem;   /* 2px */
+    --ds-space-1: 0.25rem;      /* 4px */
+    --ds-space-1-5: 0.375rem;   /* 6px */
+    --ds-space-2: 0.5rem;       /* 8px */
+    --ds-space-2-5: 0.625rem;   /* 10px */
+    --ds-space-3: 0.75rem;      /* 12px */
+    --ds-space-3-5: 0.875rem;   /* 14px */
+    --ds-space-4: 1rem;         /* 16px */
+    --ds-space-5: 1.25rem;      /* 20px */
+    --ds-space-6: 1.5rem;       /* 24px */
+    --ds-space-7: 1.75rem;      /* 28px */
+    --ds-space-8: 2rem;         /* 32px */
+    --ds-space-9: 2.25rem;      /* 36px */
+    --ds-space-10: 2.5rem;      /* 40px */
+    --ds-space-11: 2.75rem;     /* 44px */
+    --ds-space-12: 3rem;        /* 48px */
+    --ds-space-14: 3.5rem;      /* 56px */
+    --ds-space-16: 4rem;        /* 64px */
+    --ds-space-20: 5rem;        /* 80px */
+    --ds-space-24: 6rem;        /* 96px */
+    --ds-space-28: 7rem;        /* 112px */
+    --ds-space-32: 8rem;        /* 128px */
+    --ds-space-36: 9rem;        /* 144px */
+    --ds-space-40: 10rem;       /* 160px */
+    --ds-space-44: 11rem;       /* 176px */
+    --ds-space-48: 12rem;       /* 192px */
+    --ds-space-52: 13rem;       /* 208px */
+    --ds-space-56: 14rem;       /* 224px */
+    --ds-space-60: 15rem;       /* 240px */
+    --ds-space-64: 16rem;       /* 256px */
+    --ds-space-72: 18rem;       /* 288px */
+    --ds-space-80: 20rem;       /* 320px */
+    --ds-space-96: 24rem;       /* 384px */
+
+    /* Semantic Spacing */
+    --ds-space-component-xs: var(--ds-space-1);
+    --ds-space-component-sm: var(--ds-space-2);
+    --ds-space-component-md: var(--ds-space-4);
+    --ds-space-component-lg: var(--ds-space-6);
+    --ds-space-component-xl: var(--ds-space-8);
+    --ds-space-component-2xl: var(--ds-space-12);
+
+    --ds-space-layout-xs: var(--ds-space-4);
+    --ds-space-layout-sm: var(--ds-space-6);
+    --ds-space-layout-md: var(--ds-space-8);
+    --ds-space-layout-lg: var(--ds-space-12);
+    --ds-space-layout-xl: var(--ds-space-16);
+    --ds-space-layout-2xl: var(--ds-space-24);
+
+    /* Container Spacing */
+    --ds-space-container-padding-mobile: var(--ds-space-4);
+    --ds-space-container-padding-tablet: var(--ds-space-6);
+    --ds-space-container-padding-desktop: var(--ds-space-8);
+
+    /* Section Spacing */
+    --ds-space-section-xs: var(--ds-space-8);
+    --ds-space-section-sm: var(--ds-space-12);
+    --ds-space-section-md: var(--ds-space-16);
+    --ds-space-section-lg: var(--ds-space-24);
+    --ds-space-section-xl: var(--ds-space-32);
+
+    /* Grid and Gap Spacing */
+    --ds-gap-xs: var(--ds-space-1);
+    --ds-gap-sm: var(--ds-space-2);
+    --ds-gap-md: var(--ds-space-4);
+    --ds-gap-lg: var(--ds-space-6);
+    --ds-gap-xl: var(--ds-space-8);
+    --ds-gap-2xl: var(--ds-space-12);
+
+    /* Form Spacing */
+    --ds-space-form-element: var(--ds-space-4);
+    --ds-space-form-group: var(--ds-space-6);
+    --ds-space-form-section: var(--ds-space-8);
+
+    /* Card Spacing */
+    --ds-space-card-padding-sm: var(--ds-space-4);
+    --ds-space-card-padding-md: var(--ds-space-6);
+    --ds-space-card-padding-lg: var(--ds-space-8);
+    --ds-space-card-gap: var(--ds-space-4);
+
+    /* Button Spacing */
+    --ds-space-button-padding-x-sm: var(--ds-space-3);
+    --ds-space-button-padding-y-sm: var(--ds-space-1-5);
+    --ds-space-button-padding-x-md: var(--ds-space-4);
+    --ds-space-button-padding-y-md: var(--ds-space-2-5);
+    --ds-space-button-padding-x-lg: var(--ds-space-6);
+    --ds-space-button-padding-y-lg: var(--ds-space-3);
+    --ds-space-button-padding-x-xl: var(--ds-space-8);
+    --ds-space-button-padding-y-xl: var(--ds-space-4);
+
+    /* Icon Spacing */
+    --ds-space-icon-gap-sm: var(--ds-space-1-5);
+    --ds-space-icon-gap-md: var(--ds-space-2);
+    --ds-space-icon-gap-lg: var(--ds-space-3);
+  }
+
+  @media (min-width: 768px) {
+    :root {
+      /* Responsive Spacing - Tablet */
+      --ds-space-container-padding: var(--ds-space-container-padding-tablet);
+      --ds-space-section-xs: var(--ds-space-12);
+      --ds-space-section-sm: var(--ds-space-16);
+      --ds-space-section-md: var(--ds-space-24);
+      --ds-space-section-lg: var(--ds-space-32);
+      --ds-space-section-xl: var(--ds-space-40);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    :root {
+      /* Responsive Spacing - Desktop */
+      --ds-space-container-padding: var(--ds-space-container-padding-desktop);
+      --ds-space-section-xs: var(--ds-space-16);
+      --ds-space-section-sm: var(--ds-space-24);
+      --ds-space-section-md: var(--ds-space-32);
+      --ds-space-section-lg: var(--ds-space-40);
+      --ds-space-section-xl: var(--ds-space-48);
+    }
+  }
+}

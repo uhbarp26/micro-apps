@@ -1,0 +1,143 @@
+/**
+ * Design System - Color Tokens
+ * 
+ * This file contains all color tokens used across the application.
+ * These tokens support both light and dark themes using CSS classes.
+ */
+
+@layer base {
+  :root {
+    /* Brand Colors */
+    --ds-color-primary-50: #eff6ff;
+    --ds-color-primary-100: #dbeafe;
+    --ds-color-primary-200: #bfdbfe;
+    --ds-color-primary-300: #93c5fd;
+    --ds-color-primary-400: #60a5fa;
+    --ds-color-primary-500: #3b82f6;
+    --ds-color-primary-600: #2563eb;
+    --ds-color-primary-700: #1d4ed8;
+    --ds-color-primary-800: #1e40af;
+    --ds-color-primary-900: #1e3a8a;
+    --ds-color-primary-950: #172554;
+
+    /* Secondary Colors */
+    --ds-color-secondary-50: #f8fafc;
+    --ds-color-secondary-100: #f1f5f9;
+    --ds-color-secondary-200: #e2e8f0;
+    --ds-color-secondary-300: #cbd5e1;
+    --ds-color-secondary-400: #94a3b8;
+    --ds-color-secondary-500: #64748b;
+    --ds-color-secondary-600: #475569;
+    --ds-color-secondary-700: #334155;
+    --ds-color-secondary-800: #1e293b;
+    --ds-color-secondary-900: #0f172a;
+    --ds-color-secondary-950: #020617;
+
+    /* Success Colors */
+    --ds-color-success-50: #f0fdf4;
+    --ds-color-success-100: #dcfce7;
+    --ds-color-success-200: #bbf7d0;
+    --ds-color-success-300: #86efac;
+    --ds-color-success-400: #4ade80;
+    --ds-color-success-500: #22c55e;
+    --ds-color-success-600: #16a34a;
+    --ds-color-success-700: #15803d;
+    --ds-color-success-800: #166534;
+    --ds-color-success-900: #14532d;
+    --ds-color-success-950: #052e16;
+
+    /* Warning Colors */
+    --ds-color-warning-50: #fffbeb;
+    --ds-color-warning-100: #fef3c7;
+    --ds-color-warning-200: #fde68a;
+    --ds-color-warning-300: #fcd34d;
+    --ds-color-warning-400: #fbbf24;
+    --ds-color-warning-500: #f59e0b;
+    --ds-color-warning-600: #d97706;
+    --ds-color-warning-700: #b45309;
+    --ds-color-warning-800: #92400e;
+    --ds-color-warning-900: #78350f;
+    --ds-color-warning-950: #451a03;
+
+    /* Error Colors */
+    --ds-color-error-50: #fef2f2;
+    --ds-color-error-100: #fee2e2;
+    --ds-color-error-200: #fecaca;
+    --ds-color-error-300: #fca5a5;
+    --ds-color-error-400: #f87171;
+    --ds-color-error-500: #ef4444;
+    --ds-color-error-600: #dc2626;
+    --ds-color-error-700: #b91c1c;
+    --ds-color-error-800: #991b1b;
+    --ds-color-error-900: #7f1d1d;
+    --ds-color-error-950: #450a0a;
+
+    /* Neutral Colors */
+    --ds-color-neutral-50: #fafafa;
+    --ds-color-neutral-100: #f4f4f5;
+    --ds-color-neutral-200: #e4e4e7;
+    --ds-color-neutral-300: #d4d4d8;
+    --ds-color-neutral-400: #a1a1aa;
+    --ds-color-neutral-500: #71717a;
+    --ds-color-neutral-600: #52525b;
+    --ds-color-neutral-700: #3f3f46;
+    --ds-color-neutral-800: #27272a;
+    --ds-color-neutral-900: #18181b;
+    --ds-color-neutral-950: #09090b;
+  }
+
+  /* Light Theme - Default */
+  :root,
+  .theme-light {
+    /* Semantic Color Mappings - Light Theme */
+    --ds-color-background: var(--ds-color-neutral-50);
+    --ds-color-surface: var(--ds-color-neutral-100);
+    --ds-color-surface-elevated: #ffffff;
+    --ds-color-border: var(--ds-color-neutral-200);
+    --ds-color-border-subtle: var(--ds-color-neutral-100);
+    --ds-color-text-primary: var(--ds-color-neutral-900);
+    --ds-color-text-secondary: var(--ds-color-neutral-600);
+    --ds-color-text-tertiary: var(--ds-color-neutral-500);
+    --ds-color-text-disabled: var(--ds-color-neutral-400);
+    --ds-color-text-inverse: #ffffff;
+    --ds-color-text-on-primary: #ffffff;
+    --ds-color-text-on-success: #ffffff;
+    --ds-color-text-on-warning: var(--ds-color-warning-900);
+    --ds-color-text-on-error: #ffffff;
+
+    /* Interactive Colors */
+    --ds-color-interactive-primary: var(--ds-color-primary-600);
+    --ds-color-interactive-primary-hover: var(--ds-color-primary-700);
+    --ds-color-interactive-primary-active: var(--ds-color-primary-800);
+    --ds-color-interactive-secondary: var(--ds-color-secondary-600);
+    --ds-color-interactive-secondary-hover: var(--ds-color-secondary-700);
+    --ds-color-interactive-secondary-active: var(--ds-color-secondary-800);
+  }
+
+  /* Dark Theme */
+  .theme-dark {
+    /* Semantic Color Mappings - Dark Theme */
+    --ds-color-background: var(--ds-color-neutral-950);
+    --ds-color-surface: var(--ds-color-neutral-900);
+    --ds-color-surface-elevated: var(--ds-color-neutral-800);
+    --ds-color-border: var(--ds-color-neutral-800);
+    --ds-color-border-subtle: var(--ds-color-neutral-900);
+    --ds-color-text-primary: var(--ds-color-neutral-50);
+    --ds-color-text-secondary: var(--ds-color-neutral-400);
+    --ds-color-text-tertiary: var(--ds-color-neutral-500);
+    --ds-color-text-disabled: var(--ds-color-neutral-600);
+    --ds-color-text-inverse: var(--ds-color-neutral-900);
+    --ds-color-text-on-primary: #ffffff;
+    --ds-color-text-on-success: #ffffff;
+    --ds-color-text-on-warning: var(--ds-color-warning-900);
+    --ds-color-text-on-error: #ffffff;
+
+    /* Interactive Colors - Dark Theme */
+    --ds-color-interactive-primary: var(--ds-color-primary-500);
+    --ds-color-interactive-primary-hover: var(--ds-color-primary-400);
+    --ds-color-interactive-primary-active: var(--ds-color-primary-300);
+    --ds-color-interactive-secondary: var(--ds-color-secondary-400);
+    --ds-color-interactive-secondary-hover: var(--ds-color-secondary-300);
+    --ds-color-interactive-secondary-active: var(--ds-color-secondary-200);
+  }
+}

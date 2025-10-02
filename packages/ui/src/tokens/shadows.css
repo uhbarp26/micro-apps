@@ -1,0 +1,73 @@
+/**
+ * Design System - Shadow Tokens
+ * 
+ * This file contains all shadow and elevation design tokens.
+ * Shadows help create depth and hierarchy in the interface.
+ */
+
+@layer base {
+  :root {
+    /* Shadow Tokens */
+    --ds-shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --ds-shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+    --ds-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --ds-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --ds-shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    --ds-shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+    --ds-shadow-inner: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+    --ds-shadow-none: 0 0 #0000;
+
+    /* Colored Shadows */
+    --ds-shadow-primary: 0 4px 14px 0 rgb(59 130 246 / 0.15);
+    --ds-shadow-secondary: 0 4px 14px 0 rgb(100 116 139 / 0.15);
+    --ds-shadow-success: 0 4px 14px 0 rgb(34 197 94 / 0.15);
+    --ds-shadow-warning: 0 4px 14px 0 rgb(245 158 11 / 0.15);
+    --ds-shadow-error: 0 4px 14px 0 rgb(239 68 68 / 0.15);
+
+    /* Focus Shadows */
+    --ds-shadow-focus-primary: 0 0 0 3px rgb(59 130 246 / 0.2);
+    --ds-shadow-focus-secondary: 0 0 0 3px rgb(100 116 139 / 0.2);
+    --ds-shadow-focus-success: 0 0 0 3px rgb(34 197 94 / 0.2);
+    --ds-shadow-focus-warning: 0 0 0 3px rgb(245 158 11 / 0.2);
+    --ds-shadow-focus-error: 0 0 0 3px rgb(239 68 68 / 0.2);
+
+    /* Semantic Shadow Mappings */
+    --ds-shadow-card: var(--ds-shadow-sm);
+    --ds-shadow-card-hover: var(--ds-shadow-md);
+    --ds-shadow-dropdown: var(--ds-shadow-lg);
+    --ds-shadow-modal: var(--ds-shadow-2xl);
+    --ds-shadow-button: var(--ds-shadow-xs);
+    --ds-shadow-button-hover: var(--ds-shadow-sm);
+    --ds-shadow-input: var(--ds-shadow-inner);
+    --ds-shadow-input-focus: var(--ds-shadow-focus-primary);
+
+    /* Elevation System */
+    --ds-elevation-0: var(--ds-shadow-none);
+    --ds-elevation-1: var(--ds-shadow-xs);
+    --ds-elevation-2: var(--ds-shadow-sm);
+    --ds-elevation-3: var(--ds-shadow-md);
+    --ds-elevation-4: var(--ds-shadow-lg);
+    --ds-elevation-5: var(--ds-shadow-xl);
+    --ds-elevation-6: var(--ds-shadow-2xl);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      /* Adjusted shadows for dark mode */
+      --ds-shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+      --ds-shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.4);
+      --ds-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.4);
+      --ds-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.4);
+      --ds-shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.4), 0 8px 10px -6px rgb(0 0 0 / 0.4);
+      --ds-shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.6);
+      --ds-shadow-inner: inset 0 2px 4px 0 rgb(0 0 0 / 0.2);
+
+      /* Colored shadows for dark mode */
+      --ds-shadow-primary: 0 4px 14px 0 rgb(59 130 246 / 0.3);
+      --ds-shadow-secondary: 0 4px 14px 0 rgb(100 116 139 / 0.3);
+      --ds-shadow-success: 0 4px 14px 0 rgb(34 197 94 / 0.3);
+      --ds-shadow-warning: 0 4px 14px 0 rgb(245 158 11 / 0.3);
+      --ds-shadow-error: 0 4px 14px 0 rgb(239 68 68 / 0.3);
+    }
+  }
+}

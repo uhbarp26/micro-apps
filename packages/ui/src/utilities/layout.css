@@ -1,0 +1,694 @@
+/**
+ * Design System - Layout Utilities
+ * 
+ * This file contains comprehensive layout utilities using design system tokens.
+ * Includes container, flexbox, grid, position, display, overflow, and z-index utilities.
+ */
+
+@layer utilities {
+  /* ===== CONTAINER UTILITIES ===== */
+  .ds-container {
+    width: 100%;
+    max-width: var(--ds-container-max-width);
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: var(--ds-space-container-padding-x);
+    padding-right: var(--ds-space-container-padding-x);
+  }
+
+  .ds-container-sm {
+    max-width: var(--ds-container-sm);
+  }
+
+  .ds-container-md {
+    max-width: var(--ds-container-md);
+  }
+
+  .ds-container-lg {
+    max-width: var(--ds-container-lg);
+  }
+
+  .ds-container-xl {
+    max-width: var(--ds-container-xl);
+  }
+
+  .ds-container-2xl {
+    max-width: var(--ds-container-2xl);
+  }
+
+  .ds-container-fluid {
+    max-width: none;
+    width: 100%;
+  }
+
+  /* ===== DISPLAY UTILITIES ===== */
+  .ds-block {
+    display: block;
+  }
+
+  .ds-inline-block {
+    display: inline-block;
+  }
+
+  .ds-inline {
+    display: inline;
+  }
+
+  .ds-flex {
+    display: flex;
+  }
+
+  .ds-inline-flex {
+    display: inline-flex;
+  }
+
+  .ds-grid {
+    display: grid;
+  }
+
+  .ds-inline-grid {
+    display: inline-grid;
+  }
+
+  .ds-table {
+    display: table;
+  }
+
+  .ds-table-row {
+    display: table-row;
+  }
+
+  .ds-table-cell {
+    display: table-cell;
+  }
+
+  .ds-hidden {
+    display: none;
+  }
+
+  /* ===== FLEXBOX UTILITIES ===== */
+  .ds-flex-row {
+    flex-direction: row;
+  }
+
+  .ds-flex-row-reverse {
+    flex-direction: row-reverse;
+  }
+
+  .ds-flex-col {
+    flex-direction: column;
+  }
+
+  .ds-flex-col-reverse {
+    flex-direction: column-reverse;
+  }
+
+  .ds-flex-wrap {
+    flex-wrap: wrap;
+  }
+
+  .ds-flex-wrap-reverse {
+    flex-wrap: wrap-reverse;
+  }
+
+  .ds-flex-nowrap {
+    flex-wrap: nowrap;
+  }
+
+  .ds-items-start {
+    align-items: flex-start;
+  }
+
+  .ds-items-end {
+    align-items: flex-end;
+  }
+
+  .ds-items-center {
+    align-items: center;
+  }
+
+  .ds-items-baseline {
+    align-items: baseline;
+  }
+
+  .ds-items-stretch {
+    align-items: stretch;
+  }
+
+  .ds-self-auto {
+    align-self: auto;
+  }
+
+  .ds-self-start {
+    align-self: flex-start;
+  }
+
+  .ds-self-end {
+    align-self: flex-end;
+  }
+
+  .ds-self-center {
+    align-self: center;
+  }
+
+  .ds-self-stretch {
+    align-self: stretch;
+  }
+
+  .ds-justify-start {
+    justify-content: flex-start;
+  }
+
+  .ds-justify-end {
+    justify-content: flex-end;
+  }
+
+  .ds-justify-center {
+    justify-content: center;
+  }
+
+  .ds-justify-between {
+    justify-content: space-between;
+  }
+
+  .ds-justify-around {
+    justify-content: space-around;
+  }
+
+  .ds-justify-evenly {
+    justify-content: space-evenly;
+  }
+
+  .ds-content-start {
+    align-content: flex-start;
+  }
+
+  .ds-content-end {
+    align-content: flex-end;
+  }
+
+  .ds-content-center {
+    align-content: center;
+  }
+
+  .ds-content-between {
+    align-content: space-between;
+  }
+
+  .ds-content-around {
+    align-content: space-around;
+  }
+
+  .ds-content-evenly {
+    align-content: space-evenly;
+  }
+
+  /* Flex grow/shrink utilities */
+  .ds-flex-1 {
+    flex: 1 1 0%;
+  }
+
+  .ds-flex-auto {
+    flex: 1 1 auto;
+  }
+
+  .ds-flex-initial {
+    flex: 0 1 auto;
+  }
+
+  .ds-flex-none {
+    flex: none;
+  }
+
+  .ds-grow {
+    flex-grow: 1;
+  }
+
+  .ds-grow-0 {
+    flex-grow: 0;
+  }
+
+  .ds-shrink {
+    flex-shrink: 1;
+  }
+
+  .ds-shrink-0 {
+    flex-shrink: 0;
+  }
+
+  /* ===== GRID UTILITIES ===== */
+  .ds-grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+
+  .ds-grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ds-grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .ds-grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .ds-grid-cols-5 {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .ds-grid-cols-6 {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .ds-grid-cols-12 {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .ds-grid-rows-1 {
+    grid-template-rows: repeat(1, minmax(0, 1fr));
+  }
+
+  .ds-grid-rows-2 {
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+  }
+
+  .ds-grid-rows-3 {
+    grid-template-rows: repeat(3, minmax(0, 1fr));
+  }
+
+  .ds-grid-rows-4 {
+    grid-template-rows: repeat(4, minmax(0, 1fr));
+  }
+
+  .ds-grid-rows-5 {
+    grid-template-rows: repeat(5, minmax(0, 1fr));
+  }
+
+  .ds-grid-rows-6 {
+    grid-template-rows: repeat(6, minmax(0, 1fr));
+  }
+
+  /* Grid column span utilities */
+  .ds-col-span-1 {
+    grid-column: span 1 / span 1;
+  }
+
+  .ds-col-span-2 {
+    grid-column: span 2 / span 2;
+  }
+
+  .ds-col-span-3 {
+    grid-column: span 3 / span 3;
+  }
+
+  .ds-col-span-4 {
+    grid-column: span 4 / span 4;
+  }
+
+  .ds-col-span-5 {
+    grid-column: span 5 / span 5;
+  }
+
+  .ds-col-span-6 {
+    grid-column: span 6 / span 6;
+  }
+
+  .ds-col-span-full {
+    grid-column: 1 / -1;
+  }
+
+  /* Grid row span utilities */
+  .ds-row-span-1 {
+    grid-row: span 1 / span 1;
+  }
+
+  .ds-row-span-2 {
+    grid-row: span 2 / span 2;
+  }
+
+  .ds-row-span-3 {
+    grid-row: span 3 / span 3;
+  }
+
+  .ds-row-span-4 {
+    grid-row: span 4 / span 4;
+  }
+
+  .ds-row-span-5 {
+    grid-row: span 5 / span 5;
+  }
+
+  .ds-row-span-6 {
+    grid-row: span 6 / span 6;
+  }
+
+  .ds-row-span-full {
+    grid-row: 1 / -1;
+  }
+
+  /* Grid gap utilities */
+  .ds-gap-0 {
+    gap: 0;
+  }
+
+  .ds-gap-1 {
+    gap: var(--ds-space-1);
+  }
+
+  .ds-gap-2 {
+    gap: var(--ds-space-2);
+  }
+
+  .ds-gap-3 {
+    gap: var(--ds-space-3);
+  }
+
+  .ds-gap-4 {
+    gap: var(--ds-space-4);
+  }
+
+  .ds-gap-5 {
+    gap: var(--ds-space-5);
+  }
+
+  .ds-gap-6 {
+    gap: var(--ds-space-6);
+  }
+
+  .ds-gap-8 {
+    gap: var(--ds-space-8);
+  }
+
+  .ds-gap-10 {
+    gap: var(--ds-space-10);
+  }
+
+  .ds-gap-12 {
+    gap: var(--ds-space-12);
+  }
+
+  .ds-gap-16 {
+    gap: var(--ds-space-16);
+  }
+
+  .ds-gap-20 {
+    gap: var(--ds-space-20);
+  }
+
+  .ds-gap-24 {
+    gap: var(--ds-space-24);
+  }
+
+  .ds-gap-x-0 {
+    column-gap: 0;
+  }
+
+  .ds-gap-x-1 {
+    column-gap: var(--ds-space-1);
+  }
+
+  .ds-gap-x-2 {
+    column-gap: var(--ds-space-2);
+  }
+
+  .ds-gap-x-3 {
+    column-gap: var(--ds-space-3);
+  }
+
+  .ds-gap-x-4 {
+    column-gap: var(--ds-space-4);
+  }
+
+  .ds-gap-x-5 {
+    column-gap: var(--ds-space-5);
+  }
+
+  .ds-gap-x-6 {
+    column-gap: var(--ds-space-6);
+  }
+
+  .ds-gap-x-8 {
+    column-gap: var(--ds-space-8);
+  }
+
+  .ds-gap-y-0 {
+    row-gap: 0;
+  }
+
+  .ds-gap-y-1 {
+    row-gap: var(--ds-space-1);
+  }
+
+  .ds-gap-y-2 {
+    row-gap: var(--ds-space-2);
+  }
+
+  .ds-gap-y-3 {
+    row-gap: var(--ds-space-3);
+  }
+
+  .ds-gap-y-4 {
+    row-gap: var(--ds-space-4);
+  }
+
+  .ds-gap-y-5 {
+    row-gap: var(--ds-space-5);
+  }
+
+  .ds-gap-y-6 {
+    row-gap: var(--ds-space-6);
+  }
+
+  .ds-gap-y-8 {
+    row-gap: var(--ds-space-8);
+  }
+
+  /* ===== POSITION UTILITIES ===== */
+  .ds-static {
+    position: static;
+  }
+
+  .ds-fixed {
+    position: fixed;
+  }
+
+  .ds-absolute {
+    position: absolute;
+  }
+
+  .ds-relative {
+    position: relative;
+  }
+
+  .ds-sticky {
+    position: sticky;
+  }
+
+  /* Position values */
+  .ds-inset-0 {
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+  }
+
+  .ds-inset-x-0 {
+    left: 0;
+    right: 0;
+  }
+
+  .ds-inset-y-0 {
+    top: 0;
+    bottom: 0;
+  }
+
+  .ds-top-0 {
+    top: 0;
+  }
+
+  .ds-right-0 {
+    right: 0;
+  }
+
+  .ds-bottom-0 {
+    bottom: 0;
+  }
+
+  .ds-left-0 {
+    left: 0;
+  }
+
+  .ds-top-auto {
+    top: auto;
+  }
+
+  .ds-right-auto {
+    right: auto;
+  }
+
+  .ds-bottom-auto {
+    bottom: auto;
+  }
+
+  .ds-left-auto {
+    left: auto;
+  }
+
+  /* ===== OVERFLOW UTILITIES ===== */
+  .ds-overflow-auto {
+    overflow: auto;
+  }
+
+  .ds-overflow-hidden {
+    overflow: hidden;
+  }
+
+  .ds-overflow-visible {
+    overflow: visible;
+  }
+
+  .ds-overflow-scroll {
+    overflow: scroll;
+  }
+
+  .ds-overflow-x-auto {
+    overflow-x: auto;
+  }
+
+  .ds-overflow-x-hidden {
+    overflow-x: hidden;
+  }
+
+  .ds-overflow-x-visible {
+    overflow-x: visible;
+  }
+
+  .ds-overflow-x-scroll {
+    overflow-x: scroll;
+  }
+
+  .ds-overflow-y-auto {
+    overflow-y: auto;
+  }
+
+  .ds-overflow-y-hidden {
+    overflow-y: hidden;
+  }
+
+  .ds-overflow-y-visible {
+    overflow-y: visible;
+  }
+
+  .ds-overflow-y-scroll {
+    overflow-y: scroll;
+  }
+
+  /* ===== Z-INDEX UTILITIES ===== */
+  .ds-z-0 {
+    z-index: 0;
+  }
+
+  .ds-z-10 {
+    z-index: 10;
+  }
+
+  .ds-z-20 {
+    z-index: 20;
+  }
+
+  .ds-z-30 {
+    z-index: 30;
+  }
+
+  .ds-z-40 {
+    z-index: 40;
+  }
+
+  .ds-z-50 {
+    z-index: 50;
+  }
+
+  .ds-z-auto {
+    z-index: auto;
+  }
+
+  /* ===== VISIBILITY UTILITIES ===== */
+  .ds-visible {
+    visibility: visible;
+  }
+
+  .ds-invisible {
+    visibility: hidden;
+  }
+
+  /* ===== FLOAT UTILITIES ===== */
+  .ds-float-right {
+    float: right;
+  }
+
+  .ds-float-left {
+    float: left;
+  }
+
+  .ds-float-none {
+    float: none;
+  }
+
+  .ds-clear-left {
+    clear: left;
+  }
+
+  .ds-clear-right {
+    clear: right;
+  }
+
+  .ds-clear-both {
+    clear: both;
+  }
+
+  .ds-clear-none {
+    clear: none;
+  }
+
+  /* ===== OBJECT FIT UTILITIES ===== */
+  .ds-object-contain {
+    object-fit: contain;
+  }
+
+  .ds-object-cover {
+    object-fit: cover;
+  }
+
+  .ds-object-fill {
+    object-fit: fill;
+  }
+
+  .ds-object-none {
+    object-fit: none;
+  }
+
+  .ds-object-scale-down {
+    object-fit: scale-down;
+  }
+
+  .ds-object-center {
+    object-position: center;
+  }
+
+  .ds-object-top {
+    object-position: top;
+  }
+
+  .ds-object-right {
+    object-position: right;
+  }
+
+  .ds-object-bottom {
+    object-position: bottom;
+  }
+
+  .ds-object-left {
+    object-position: left;
+  }
+}

@@ -1,0 +1,304 @@
+/**
+ * Design System - Base Component Styles
+ * 
+ * This file contains base styles and typography classes
+ * that use the design system tokens.
+ */
+
+@layer components {
+  /* Typography Classes */
+  .ds-heading-1 {
+    font-size: var(--ds-heading-1-size);
+    font-weight: var(--ds-heading-1-weight);
+    line-height: var(--ds-heading-1-leading);
+    letter-spacing: var(--ds-heading-1-tracking);
+    color: var(--ds-color-text-primary);
+    font-family: var(--ds-font-sans);
+  }
+
+  .ds-heading-2 {
+    font-size: var(--ds-heading-2-size);
+    font-weight: var(--ds-heading-2-weight);
+    line-height: var(--ds-heading-2-leading);
+    letter-spacing: var(--ds-heading-2-tracking);
+    color: var(--ds-color-text-primary);
+    font-family: var(--ds-font-sans);
+  }
+
+  .ds-heading-3 {
+    font-size: var(--ds-heading-3-size);
+    font-weight: var(--ds-heading-3-weight);
+    line-height: var(--ds-heading-3-leading);
+    letter-spacing: var(--ds-heading-3-tracking);
+    color: var(--ds-color-text-primary);
+    font-family: var(--ds-font-sans);
+  }
+
+  .ds-heading-4 {
+    font-size: var(--ds-heading-4-size);
+    font-weight: var(--ds-heading-4-weight);
+    line-height: var(--ds-heading-4-leading);
+    letter-spacing: var(--ds-heading-4-tracking);
+    color: var(--ds-color-text-primary);
+    font-family: var(--ds-font-sans);
+  }
+
+  .ds-heading-5 {
+    font-size: var(--ds-heading-5-size);
+    font-weight: var(--ds-heading-5-weight);
+    line-height: var(--ds-heading-5-leading);
+    letter-spacing: var(--ds-heading-5-tracking);
+    color: var(--ds-color-text-primary);
+    font-family: var(--ds-font-sans);
+  }
+
+  .ds-heading-6 {
+    font-size: var(--ds-heading-6-size);
+    font-weight: var(--ds-heading-6-weight);
+    line-height: var(--ds-heading-6-leading);
+    letter-spacing: var(--ds-heading-6-tracking);
+    color: var(--ds-color-text-primary);
+    font-family: var(--ds-font-sans);
+  }
+
+  .ds-body-large {
+    font-size: var(--ds-body-large-size);
+    font-weight: var(--ds-body-large-weight);
+    line-height: var(--ds-body-large-leading);
+    letter-spacing: var(--ds-body-large-tracking);
+    color: var(--ds-color-text-primary);
+    font-family: var(--ds-font-sans);
+  }
+
+  .ds-body {
+    font-size: var(--ds-body-size);
+    font-weight: var(--ds-body-weight);
+    line-height: var(--ds-body-leading);
+    letter-spacing: var(--ds-body-tracking);
+    color: var(--ds-color-text-primary);
+    font-family: var(--ds-font-sans);
+  }
+
+  .ds-body-small {
+    font-size: var(--ds-body-small-size);
+    font-weight: var(--ds-body-small-weight);
+    line-height: var(--ds-body-small-leading);
+    letter-spacing: var(--ds-body-small-tracking);
+    color: var(--ds-color-text-secondary);
+    font-family: var(--ds-font-sans);
+  }
+
+  .ds-caption {
+    font-size: var(--ds-caption-size);
+    font-weight: var(--ds-caption-weight);
+    line-height: var(--ds-caption-leading);
+    letter-spacing: var(--ds-caption-tracking);
+    color: var(--ds-color-text-tertiary);
+    font-family: var(--ds-font-sans);
+  }
+
+  .ds-overline {
+    font-size: var(--ds-overline-size);
+    font-weight: var(--ds-overline-weight);
+    line-height: var(--ds-overline-leading);
+    letter-spacing: var(--ds-overline-tracking);
+    color: var(--ds-color-text-secondary);
+    font-family: var(--ds-font-sans);
+    text-transform: uppercase;
+  }
+
+  /* Text Color Utilities */
+  .ds-text-primary {
+    color: var(--ds-color-text-primary);
+  }
+
+  .ds-text-secondary {
+    color: var(--ds-color-text-secondary);
+  }
+
+  .ds-text-tertiary {
+    color: var(--ds-color-text-tertiary);
+  }
+
+  .ds-text-disabled {
+    color: var(--ds-color-text-disabled);
+  }
+
+  .ds-text-inverse {
+    color: var(--ds-color-text-inverse);
+  }
+
+  .ds-text-success {
+    color: var(--ds-color-success-600);
+  }
+
+  .ds-text-warning {
+    color: var(--ds-color-warning-600);
+  }
+
+  .ds-text-error {
+    color: var(--ds-color-error-600);
+  }
+
+  /* Background Color Utilities */
+  .ds-bg-background {
+    background-color: var(--ds-color-background);
+  }
+
+  .ds-bg-surface {
+    background-color: var(--ds-color-surface);
+  }
+
+  .ds-bg-surface-elevated {
+    background-color: var(--ds-color-surface-elevated);
+  }
+
+  .ds-bg-primary {
+    background-color: var(--ds-color-primary-600);
+  }
+
+  .ds-bg-secondary {
+    background-color: var(--ds-color-secondary-600);
+  }
+
+  .ds-bg-success {
+    background-color: var(--ds-color-success-600);
+  }
+
+  .ds-bg-warning {
+    background-color: var(--ds-color-warning-600);
+  }
+
+  .ds-bg-error {
+    background-color: var(--ds-color-error-600);
+  }
+
+  /* Border Utilities */
+  .ds-border {
+    border: var(--ds-border-card);
+  }
+
+  .ds-border-t {
+    border-top: var(--ds-border-divider);
+  }
+
+  .ds-border-r {
+    border-right: var(--ds-border-divider);
+  }
+
+  .ds-border-b {
+    border-bottom: var(--ds-border-divider);
+  }
+
+  .ds-border-l {
+    border-left: var(--ds-border-divider);
+  }
+
+  /* Border Radius Utilities */
+  .ds-rounded-none {
+    border-radius: var(--ds-radius-none);
+  }
+
+  .ds-rounded-sm {
+    border-radius: var(--ds-radius-sm);
+  }
+
+  .ds-rounded {
+    border-radius: var(--ds-radius-base);
+  }
+
+  .ds-rounded-md {
+    border-radius: var(--ds-radius-md);
+  }
+
+  .ds-rounded-lg {
+    border-radius: var(--ds-radius-lg);
+  }
+
+  .ds-rounded-xl {
+    border-radius: var(--ds-radius-xl);
+  }
+
+  .ds-rounded-2xl {
+    border-radius: var(--ds-radius-2xl);
+  }
+
+  .ds-rounded-3xl {
+    border-radius: var(--ds-radius-3xl);
+  }
+
+  .ds-rounded-full {
+    border-radius: var(--ds-radius-full);
+  }
+
+  /* Shadow Utilities */
+  .ds-shadow-none {
+    box-shadow: var(--ds-shadow-none);
+  }
+
+  .ds-shadow-xs {
+    box-shadow: var(--ds-shadow-xs);
+  }
+
+  .ds-shadow-sm {
+    box-shadow: var(--ds-shadow-sm);
+  }
+
+  .ds-shadow-md {
+    box-shadow: var(--ds-shadow-md);
+  }
+
+  .ds-shadow-lg {
+    box-shadow: var(--ds-shadow-lg);
+  }
+
+  .ds-shadow-xl {
+    box-shadow: var(--ds-shadow-xl);
+  }
+
+  .ds-shadow-2xl {
+    box-shadow: var(--ds-shadow-2xl);
+  }
+
+  .ds-shadow-inner {
+    box-shadow: var(--ds-shadow-inner);
+  }
+
+  /* Focus Styles */
+  .ds-focus {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    box-shadow: var(--ds-shadow-focus-primary);
+  }
+
+  .ds-focus:focus {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    box-shadow: var(--ds-shadow-focus-primary);
+  }
+
+  /* Transitions */
+  .ds-transition {
+    transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+  }
+
+  .ds-transition-colors {
+    transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+  }
+
+  .ds-transition-shadow {
+    transition-property: box-shadow;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+  }
+
+  .ds-transition-transform {
+    transition-property: transform;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+  }
+}

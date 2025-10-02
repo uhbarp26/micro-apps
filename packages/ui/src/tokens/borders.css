@@ -1,0 +1,87 @@
+/**
+ * Design System - Border Tokens
+ * 
+ * This file contains all border-related design tokens including
+ * border radius, border widths, and border styles.
+ */
+
+@layer base {
+  :root {
+    /* Border Radius */
+    --ds-radius-none: 0;
+    --ds-radius-sm: 0.125rem;    /* 2px */
+    --ds-radius-base: 0.25rem;   /* 4px */
+    --ds-radius-md: 0.375rem;    /* 6px */
+    --ds-radius-lg: 0.5rem;      /* 8px */
+    --ds-radius-xl: 0.75rem;     /* 12px */
+    --ds-radius-2xl: 1rem;       /* 16px */
+    --ds-radius-3xl: 1.5rem;     /* 24px */
+    --ds-radius-full: 9999px;
+
+    /* Border Widths */
+    --ds-border-0: 0;
+    --ds-border-1: 1px;
+    --ds-border-2: 2px;
+    --ds-border-4: 4px;
+    --ds-border-8: 8px;
+
+    /* Semantic Border Radius */
+    --ds-radius-button-sm: var(--ds-radius-base);
+    --ds-radius-button-md: var(--ds-radius-md);
+    --ds-radius-button-lg: var(--ds-radius-lg);
+    --ds-radius-button-pill: var(--ds-radius-full);
+
+    --ds-radius-input: var(--ds-radius-md);
+    --ds-radius-card: var(--ds-radius-lg);
+    --ds-radius-modal: var(--ds-radius-xl);
+    --ds-radius-dropdown: var(--ds-radius-lg);
+    --ds-radius-badge: var(--ds-radius-full);
+    --ds-radius-avatar: var(--ds-radius-full);
+    --ds-radius-image: var(--ds-radius-lg);
+
+    /* Semantic Border Widths */
+    --ds-border-default: var(--ds-border-1);
+    --ds-border-thick: var(--ds-border-2);
+    --ds-border-focus: var(--ds-border-2);
+    --ds-border-divider: var(--ds-border-1);
+
+    /* Border Colors - Using semantic color tokens */
+    --ds-border-color-default: var(--ds-color-border);
+    --ds-border-color-subtle: var(--ds-color-border-subtle);
+    --ds-border-color-primary: var(--ds-color-primary-300);
+    --ds-border-color-secondary: var(--ds-color-secondary-300);
+    --ds-border-color-success: var(--ds-color-success-300);
+    --ds-border-color-warning: var(--ds-color-warning-300);
+    --ds-border-color-error: var(--ds-color-error-300);
+    --ds-border-color-focus: var(--ds-color-primary-500);
+
+    /* Component-specific Border Styles */
+    --ds-border-input: var(--ds-border-default) solid var(--ds-border-color-default);
+    --ds-border-input-focus: var(--ds-border-focus) solid var(--ds-border-color-focus);
+    --ds-border-input-error: var(--ds-border-default) solid var(--ds-border-color-error);
+    --ds-border-input-success: var(--ds-border-default) solid var(--ds-border-color-success);
+
+    --ds-border-card: var(--ds-border-default) solid var(--ds-border-color-default);
+    --ds-border-divider: var(--ds-border-divider) solid var(--ds-border-color-subtle);
+    
+    --ds-border-button-primary: var(--ds-border-default) solid var(--ds-color-primary-600);
+    --ds-border-button-secondary: var(--ds-border-default) solid var(--ds-border-color-default);
+    --ds-border-button-ghost: var(--ds-border-default) solid transparent;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      /* Dark mode border color adjustments */
+      --ds-border-color-primary: var(--ds-color-primary-600);
+      --ds-border-color-secondary: var(--ds-color-secondary-600);
+      --ds-border-color-success: var(--ds-color-success-600);
+      --ds-border-color-warning: var(--ds-color-warning-600);
+      --ds-border-color-error: var(--ds-color-error-600);
+      --ds-border-color-focus: var(--ds-color-primary-400);
+
+      /* Component border adjustments for dark mode */
+      --ds-border-input-focus: var(--ds-border-focus) solid var(--ds-border-color-focus);
+      --ds-border-button-primary: var(--ds-border-default) solid var(--ds-color-primary-500);
+    }
+  }
+}
