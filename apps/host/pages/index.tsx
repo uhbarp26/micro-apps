@@ -1,8 +1,14 @@
+import SimpleLayout from '../components/SimpleLayout';
+import SimpleDashboardMetrics from '../components/SimpleDashboardMetrics';
+import SimpleAlertsNotifications from '../components/SimpleAlertsNotifications';
+
 export default function HomePage() {
   return (
-    <div style={{ padding: '20px', textAlign: 'center' }}>
-      <h1>Hello World</h1>
-      <p>Simple Next.js test page</p>
-    </div>
+    <SimpleLayout title="Overview" showExportButton={true}>
+      <div className="space-y-8">
+        <SimpleDashboardMetrics />
+        <SimpleAlertsNotifications />
+      </div>
+    </SimpleLayout>
   );
 }

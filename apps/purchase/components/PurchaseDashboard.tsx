@@ -5,7 +5,7 @@ export default function PurchaseDashboard() {
     <div className="space-y-6">
       <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
         <Card className="p-4">
-          <h3 className="text-sm font-medium text-gray-500">Total Orders</h3>
+          <h3 className="text-sm font-medium text-gray-500">Total Orders -test</h3>
           <p className="text-2xl font-bold text-gray-900">127</p>
           <p className="text-sm text-green-600">+12% from last month</p>
         </Card>

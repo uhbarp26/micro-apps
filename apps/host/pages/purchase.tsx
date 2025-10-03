@@ -1,45 +1,36 @@
+'use client';
 import dynamic from 'next/dynamic';
 import { Suspense } from 'react';
+import SimpleLayout from '../components/SimpleLayout';
 
-// Dynamically import the purchase module from the remote
-const PurchasePage = dynamic(() => import('purchase/PurchasePage'), {
+// Dynamically import the purchase dashboard component from the remote
+const PurchaseDashboard = dynamic(() => import('purchase/PurchaseDashboard'), {
   ssr: false,
-});
-
-const PurchaseLoadingFallback = () => (
-  <div style={{ 
-    display: 'flex', 
-    alignItems: 'center', 
-    justifyContent: 'center', 
-    minHeight: '100vh',
-    padding: '20px'
-  }}>
-    <div style={{
-      border: '4px solid #f3f3f3',
-      borderTop: '4px solid #3498db',
-      borderRadius: '50%',
-      width: '50px',
-      height: '50px',
-      animation: 'spin 2s linear infinite'
-    }}>
+  loading: () => (
+    <div className="flex items-center justify-center min-h-96">
+      <div className="text-center">
+        <div className="inline-block animate-spin rounded-full h-8 w-8 border-b-2 border-blue-600 mb-3"></div>
+        <p className="text-gray-600 text-sm">Loading Purchase Management...</p>
+      </div>
     </div>
-    <style jsx>{`
-      @keyframes spin {
-        0% { transform: rotate(0deg); }
-        100% { transform: rotate(360deg); }
-      }
-    `}</style>
-  </div>
-);
+  ),
+});
 
 export default function Purchase() {
   return (
-    <div className="min-h-screen bg-gray-50">
-      <Suspense fallback={<PurchaseLoadingFallback />}>
-        <div className="container mx-auto px-4 py-8">
-          <PurchasePage />
-        </div>
-      </Suspense>
-    </div>
+    <SimpleLayout title="Purchase Management" showExportButton={true} currentPath="/purchase">
+      <div className="space-y-6">
+        <Suspense fallback={
+          <div className="flex items-center justify-center min-h-96">
+            <div className="text-center">
+              <div className="inline-block animate-spin rounded-full h-8 w-8 border-b-2 border-blue-600 mb-3"></div>
+              <p className="text-gray-600 text-sm">Loading Purchase Management...</p>
+            </div>
+          </div>
+        }>
+          <PurchaseDashboard />
+        </Suspense>
+      </div>
+    </SimpleLayout>
   );
 }
